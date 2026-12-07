@@ -3285,7 +3285,7 @@
    "hub": "games",
    "path": "herd-up/herd-up.html",
    "title": "Herd Up!",
-   "blurb": "Everyone writes the answer they think most people will give. Match the herd to score, and don't be the black sheep.",
+   "blurb": "Everyone writes the answer they think most people will give. Match the herd to score. The odd one out gets dressed up, and the farmer won't let a sheep in costume into the barn.",
    "icon": "",
    "levels": [],
    "skills": [
@@ -3302,8 +3302,8 @@
     "think",
     "thinking",
     "herd",
-    "black sheep",
-    "idiom",
+    "odd one out",
+    "costume",
     "majority",
     "farm"
    ],
