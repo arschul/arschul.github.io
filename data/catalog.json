@@ -2834,8 +2834,8 @@
    "id": "chain",
    "hub": "games",
    "path": "chain/chain.html",
-   "title": "Chain",
-   "blurb": "Create word chains. Challenging and fun!",
+   "title": "Word Chain Party",
+   "blurb": "Teams build a word chain against the clock in Heads, Tails or Chaos mode. Run out of time and your team is out.",
    "icon": "",
    "levels": [],
    "skills": [
@@ -2843,13 +2843,19 @@
    ],
    "mode": "team",
    "prep": "none",
-   "minutes": 10,
+   "minutes": 15,
    "keywords": [
     "chain",
     "last",
     "letter",
     "warm-up",
-    "word"
+    "word",
+    "heads",
+    "tails",
+    "chaos",
+    "timer",
+    "elimination",
+    "spelling"
    ],
    "status": "live",
    "added": "2025-06-24",
