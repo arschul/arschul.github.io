@@ -3285,7 +3285,7 @@
    "hub": "games",
    "path": "herd-up/herd-up.html",
    "title": "Herd Up!",
-   "blurb": "Think like the group.",
+   "blurb": "Everyone writes the answer they think most people will give. Match the herd to score, and don't be the black sheep.",
    "icon": "",
    "levels": [],
    "skills": [
@@ -3300,11 +3300,16 @@
     "consensus",
     "group",
     "think",
-    "thinking"
+    "thinking",
+    "herd",
+    "black sheep",
+    "idiom",
+    "majority",
+    "farm"
    ],
    "status": "live",
    "added": "2026-03-18",
-   "updated": "2026-09-02",
+   "updated": "2026-12-07",
    "cover": "covers/herd-up.webp"
   },
   {
