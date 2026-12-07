@@ -4466,7 +4466,7 @@
    "hub": "games",
    "path": "unscramble/unscramble.html",
    "title": "Unscramble",
-   "blurb": "Put the letters in order to make a word in a specific category.",
+   "blurb": "Put wooden letter tiles back in order to spell a word from a category. Teams take turns, buy definitions and steal.",
    "icon": "",
    "levels": [
     "A1",
@@ -4485,11 +4485,14 @@
     "categories",
     "letters",
     "scramble",
-    "word"
+    "word",
+    "letterpress",
+    "spelling",
+    "steal"
    ],
    "status": "live",
    "added": "2025-08-22",
-   "updated": "2026-09-02",
+   "updated": "2026-12-07",
    "cover": "covers/unscramble.webp"
   },
   {
