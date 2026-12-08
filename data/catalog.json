@@ -639,31 +639,6 @@
    "status": "live"
   },
   {
-   "id": "toefl-error-correction",
-   "hub": "advanced",
-   "path": "toefl/index.html",
-   "title": "TOEFL Error Correction",
-   "blurb": "The grammar mistakes that cost students the most marks, one page per family. Each page explains the patterns behind the error, then drills them with thirty exercises — recognition, four-underlined-parts error spotting, and self-correction.",
-   "icon": "",
-   "levels": [
-    "B2",
-    "C1"
-   ],
-   "skills": [
-    "grammar"
-   ],
-   "mode": "whole-class",
-   "prep": "none",
-   "minutes": 40,
-   "keywords": [
-    "correction",
-    "error",
-    "toefl"
-   ],
-   "status": "live",
-   "section": "toefl"
-  },
-  {
    "id": "ielts-listening",
    "hub": "advanced",
    "path": "ielts/index.html",
@@ -798,7 +773,7 @@
    "id": "toefl-articles-determiners",
    "hub": "advanced",
    "path": "toefl/articles-determiners.html",
-   "title": "TOEFL Error Correction — Articles, Determiners and Countability",
+   "title": "Grammar Practice — Error Correction: Articles, Determiners and Countability",
    "blurb": "Thirty error-correction exercises on articles, determiners and countability, on screen plus a printable worksheet and key.",
    "icon": "",
    "levels": [
@@ -818,10 +793,11 @@
     "determiners",
     "toefl",
     "error",
-    "correction"
+    "correction",
+    "grammar"
    ],
    "status": "live",
-   "section": "toefl"
+   "section": "grammar"
   },
   {
    "id": "toefl-itp",
@@ -855,7 +831,7 @@
    "id": "toefl-modifiers-comparison",
    "hub": "advanced",
    "path": "toefl/modifiers-comparison.html",
-   "title": "TOEFL Error Correction — Modifiers and Comparison",
+   "title": "Grammar Practice — Error Correction: Modifiers and Comparison",
    "blurb": "Thirty error-correction exercises on modifiers and comparison, on screen plus a printable worksheet and key.",
    "icon": "",
    "levels": [
@@ -874,16 +850,17 @@
     "modifiers",
     "toefl",
     "error",
-    "correction"
+    "correction",
+    "grammar"
    ],
    "status": "live",
-   "section": "toefl"
+   "section": "grammar"
   },
   {
    "id": "toefl-parallel-structure",
    "hub": "advanced",
    "path": "toefl/parallel-structure.html",
-   "title": "TOEFL Error Correction — Parallel Structure",
+   "title": "Grammar Practice — Error Correction: Parallel Structure",
    "blurb": "Thirty error-correction exercises on parallel structure, on screen plus a printable worksheet and key.",
    "icon": "",
    "levels": [
@@ -901,16 +878,17 @@
     "structure",
     "toefl",
     "error",
-    "correction"
+    "correction",
+    "grammar"
    ],
    "status": "live",
-   "section": "toefl"
+   "section": "grammar"
   },
   {
    "id": "toefl-prepositions",
    "hub": "advanced",
    "path": "toefl/prepositions.html",
-   "title": "TOEFL Error Correction — Prepositions and Dependent Prepositions",
+   "title": "Grammar Practice — Error Correction: Prepositions and Dependent Prepositions",
    "blurb": "Thirty error-correction exercises on prepositions and dependent prepositions, on screen plus a printable worksheet and key.",
    "icon": "",
    "levels": [
@@ -929,16 +907,17 @@
     "prepositions",
     "toefl",
     "error",
-    "correction"
+    "correction",
+    "grammar"
    ],
    "status": "live",
-   "section": "toefl"
+   "section": "grammar"
   },
   {
    "id": "toefl-pronoun-reference",
    "hub": "advanced",
    "path": "toefl/pronoun-reference.html",
-   "title": "TOEFL Error Correction — Pronoun Reference and Agreement",
+   "title": "Grammar Practice — Error Correction: Pronoun Reference and Agreement",
    "blurb": "Thirty error-correction exercises on pronoun reference and agreement, on screen plus a printable worksheet and key.",
    "icon": "",
    "levels": [
@@ -958,43 +937,17 @@
     "reference",
     "toefl",
     "error",
-    "correction"
-   ],
-   "status": "live",
-   "section": "toefl"
-  },
-  {
-   "id": "toefl-quiz",
-   "hub": "advanced",
-   "path": "toefl/quiz.html",
-   "title": "TOEFL Error Correction — Quiz Builder",
-   "blurb": "Build a custom quiz across every error family.",
-   "icon": "",
-   "levels": [
-    "B2",
-    "C1"
-   ],
-   "skills": [
+    "correction",
     "grammar"
    ],
-   "mode": "solo",
-   "prep": "none",
-   "minutes": 30,
-   "keywords": [
-    "builder",
-    "quiz",
-    "toefl",
-    "error",
-    "correction"
-   ],
    "status": "live",
-   "section": "toefl"
+   "section": "grammar"
   },
   {
    "id": "toefl-sentence-boundaries",
    "hub": "advanced",
    "path": "toefl/sentence-boundaries.html",
-   "title": "TOEFL Error Correction — Sentence Boundaries",
+   "title": "Grammar Practice — Error Correction: Sentence Boundaries",
    "blurb": "Thirty error-correction exercises on sentence boundaries, on screen plus a printable worksheet and key.",
    "icon": "",
    "levels": [
@@ -1012,16 +965,17 @@
     "sentence",
     "toefl",
     "error",
-    "correction"
+    "correction",
+    "grammar"
    ],
    "status": "live",
-   "section": "toefl"
+   "section": "grammar"
   },
   {
    "id": "toefl-subject-verb-agreement",
    "hub": "advanced",
    "path": "toefl/subject-verb-agreement.html",
-   "title": "TOEFL Error Correction — Subject–Verb Agreement",
+   "title": "Grammar Practice — Error Correction: Subject–Verb Agreement",
    "blurb": "Thirty error-correction exercises on subject–verb agreement, on screen plus a printable worksheet and key.",
    "icon": "",
    "levels": [
@@ -1040,16 +994,17 @@
     "verb",
     "toefl",
     "error",
-    "correction"
+    "correction",
+    "grammar"
    ],
    "status": "live",
-   "section": "toefl"
+   "section": "grammar"
   },
   {
    "id": "toefl-tense-and-sequence",
    "hub": "advanced",
    "path": "toefl/tense-and-sequence.html",
-   "title": "TOEFL Error Correction — Verb Tense and Sequence",
+   "title": "Grammar Practice — Error Correction: Verb Tense and Sequence",
    "blurb": "Thirty error-correction exercises on verb tense and sequence, on screen plus a printable worksheet and key.",
    "icon": "",
    "levels": [
@@ -1069,16 +1024,17 @@
     "verb",
     "toefl",
     "error",
-    "correction"
+    "correction",
+    "grammar"
    ],
    "status": "live",
-   "section": "toefl"
+   "section": "grammar"
   },
   {
    "id": "toefl-verb-forms",
    "hub": "advanced",
    "path": "toefl/verb-forms.html",
-   "title": "TOEFL Error Correction — Verb Forms",
+   "title": "Grammar Practice — Error Correction: Verb Forms",
    "blurb": "Thirty error-correction exercises on verb forms, on screen plus a printable worksheet and key.",
    "icon": "",
    "levels": [
@@ -1096,16 +1052,17 @@
     "verb",
     "toefl",
     "error",
-    "correction"
+    "correction",
+    "grammar"
    ],
    "status": "live",
-   "section": "toefl"
+   "section": "grammar"
   },
   {
    "id": "toefl-word-form",
    "hub": "advanced",
    "path": "toefl/word-form.html",
-   "title": "TOEFL Error Correction — Word Form",
+   "title": "Grammar Practice — Error Correction: Word Form",
    "blurb": "Thirty error-correction exercises on word form, on screen plus a printable worksheet and key.",
    "icon": "",
    "levels": [
@@ -1123,16 +1080,17 @@
     "word",
     "toefl",
     "error",
-    "correction"
+    "correction",
+    "grammar"
    ],
    "status": "live",
-   "section": "toefl"
+   "section": "grammar"
   },
   {
    "id": "toefl-word-order",
    "hub": "advanced",
    "path": "toefl/word-order.html",
-   "title": "TOEFL Error Correction — Word Order, Inversion and Redundancy",
+   "title": "Grammar Practice — Error Correction: Word Order, Inversion and Redundancy",
    "blurb": "Thirty error-correction exercises on word order, inversion and redundancy, on screen plus a printable worksheet and key.",
    "icon": "",
    "levels": [
@@ -1153,21 +1111,23 @@
     "word",
     "toefl",
     "error",
-    "correction"
+    "correction",
+    "grammar"
    ],
    "status": "live",
-   "section": "toefl"
+   "section": "grammar"
   },
   {
    "id": "grammar-practice",
    "hub": "advanced",
    "path": "grammar/index.html",
    "title": "Grammar Practice",
-   "blurb": "Thirty sessions at B1 → B2, 100 items each, on the grammar points the TOEFL ITP tests most: explanation, Structure and Written Expression drills in the exact test format, and other kinds of practice, all printable.",
+   "blurb": "All the TOEFL ITP grammar in one place: thirty sessions at B1 → B2, 100 items each, plus eleven error-correction sheets at B2 → C1. Explanations, Structure and Written Expression drills in the exact test format, and other kinds of practice, all printable.",
    "icon": "",
    "levels": [
     "B1",
-    "B2"
+    "B2",
+    "C1"
    ],
    "skills": [
     "grammar",
@@ -1183,7 +1143,9 @@
     "itp",
     "structure",
     "written",
-    "expression"
+    "expression",
+    "error",
+    "correction"
    ],
    "status": "live",
    "section": "grammar"
@@ -1193,11 +1155,12 @@
    "hub": "advanced",
    "path": "grammar/test.html",
    "title": "Grammar Practice — Custom Test",
-   "blurb": "Build a test from any of the thirty grammar points: choose the topics and the number of questions, reveal answers on screen one at a time, and print the test with a separate answer key.",
+   "blurb": "Build a test from any grammar point in the thirty sessions or the eleven error-correction sheets: choose topics, question types (Structure, Written Expression, classify, correct the sentence, gap-fill, unscramble, rewrite) and length, reveal answers on screen one at a time, and print the test with a separate answer key.",
    "icon": "",
    "levels": [
     "B1",
-    "B2"
+    "B2",
+    "C1"
    ],
    "skills": [
     "grammar",
@@ -1219,7 +1182,12 @@
     "expression",
     "answer",
     "key",
-    "print"
+    "print",
+    "classify",
+    "gap",
+    "unscramble",
+    "rewrite",
+    "correction"
    ],
    "status": "live",
    "section": "grammar"
