@@ -913,7 +913,7 @@
    "hub": "advanced",
    "path": "toefl/listening.html",
    "title": "TOEFL ITP Listening",
-   "blurb": "A full TOEFL ITP Listening section read aloud by browser voices: 30 short conversations, 2 longer conversations and 3 talks. Run it straight through like test day with a printed answer sheet, or go through it one question at a time with transcripts and explanations.",
+   "blurb": "Two full TOEFL ITP Listening sections read aloud by browser voices, each with 30 short conversations, 2 longer conversations and 3 talks. Run one straight through like test day with a printed answer sheet, or go through it one question at a time with transcripts and explanations.",
    "icon": "",
    "levels": [
     "B1",
@@ -945,7 +945,7 @@
    "hub": "advanced",
    "path": "toefl/reading.html",
    "title": "TOEFL ITP Reading",
-   "blurb": "A full TOEFL ITP Reading section: five academic passages with ten questions each. Run it as a timed paper test with a pacing clock on the projector, or work through it one question at a time with the evidence paragraph highlighted.",
+   "blurb": "Two full TOEFL ITP Reading sections, each with five academic passages and ten questions per passage. Run one as a timed paper test with a pacing clock on the projector, or work through it one question at a time with the evidence paragraph highlighted.",
    "icon": "",
    "levels": [
     "B1",
