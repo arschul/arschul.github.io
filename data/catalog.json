@@ -800,6 +800,71 @@
    "section": "grammar"
   },
   {
+   "id": "toefl-itp-section",
+   "hub": "advanced",
+   "path": "toefl/index.html",
+   "title": "TOEFL ITP",
+   "blurb": "The TOEFL ITP section of the Advanced Hub: practice for Listening, Structure and Reading, the TOEFL Arena for team play, a full mock test and a ten-week course plan.",
+   "icon": "",
+   "levels": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "skills": [
+    "listening",
+    "grammar",
+    "reading",
+    "assessment"
+   ],
+   "mode": "teacher",
+   "prep": "none",
+   "minutes": 10,
+   "keywords": [
+    "toefl",
+    "itp",
+    "exam",
+    "course plan",
+    "ten-week",
+    "section"
+   ],
+   "status": "live",
+   "section": "toefl"
+  },
+  {
+   "id": "toefl-mock",
+   "hub": "advanced",
+   "path": "toefl/mock.html",
+   "title": "TOEFL ITP — Mock Test",
+   "blurb": "A full TOEFL ITP mock test in test order and timing: Listening read aloud, Structure and Written Expression drawn fresh from Grammar Practice for each version, and Reading, with a printable test book, answer sheet, key and a rough score estimate.",
+   "icon": "",
+   "levels": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "skills": [
+    "listening",
+    "grammar",
+    "reading",
+    "assessment"
+   ],
+   "mode": "whole-class",
+   "prep": "print",
+   "minutes": 120,
+   "keywords": [
+    "toefl",
+    "itp",
+    "mock",
+    "practice test",
+    "full test",
+    "score",
+    "answer sheet"
+   ],
+   "status": "live",
+   "section": "toefl"
+  },
+  {
    "id": "toefl-arena",
    "hub": "advanced",
    "path": "toefl/arena.html",
