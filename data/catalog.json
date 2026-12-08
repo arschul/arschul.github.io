@@ -800,11 +800,48 @@
    "section": "grammar"
   },
   {
+   "id": "toefl-arena",
+   "hub": "advanced",
+   "path": "toefl/arena.html",
+   "title": "TOEFL Arena",
+   "blurb": "Team play for TOEFL ITP grammar on the projector: vote, discuss and vote again, two-stage tests, Trap Court, Written Expression relays, confidence bets and pacing sprints, with questions drawn live from Grammar Practice.",
+   "icon": "",
+   "levels": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "skills": [
+    "grammar",
+    "speaking",
+    "assessment"
+   ],
+   "mode": "team",
+   "prep": "print",
+   "minutes": 45,
+   "keywords": [
+    "toefl",
+    "itp",
+    "arena",
+    "team",
+    "game",
+    "peer instruction",
+    "trap court",
+    "relay",
+    "bet",
+    "sprint",
+    "structure",
+    "written expression"
+   ],
+   "status": "live",
+   "section": "toefl"
+  },
+  {
    "id": "toefl-itp",
    "hub": "advanced",
    "path": "toefl-itp.html",
    "title": "TOEFL ITP Coach",
-   "blurb": "Learn and practice all three paper-based ITP sections — Listening Comprehension, Structure & Written Expression, and Reading Comprehension. Strategy walkthroughs first, then timed practice sets with explained answers.",
+   "blurb": "Learn and practice all three paper-based ITP sections — Listening Comprehension, Structure & Written Expression, and Reading Comprehension. Strategy walkthroughs first, then practice sets with explained answers.",
    "icon": "",
    "levels": [
     "B1",
