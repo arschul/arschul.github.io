@@ -837,6 +837,38 @@
    "section": "toefl"
   },
   {
+   "id": "toefl-listening",
+   "hub": "advanced",
+   "path": "toefl/listening.html",
+   "title": "TOEFL ITP Listening",
+   "blurb": "A full TOEFL ITP Listening section read aloud by browser voices: 30 short conversations, 2 longer conversations and 3 talks. Run it straight through like test day with a printed answer sheet, or go through it one question at a time with transcripts and explanations.",
+   "icon": "",
+   "levels": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "skills": [
+    "listening",
+    "assessment"
+   ],
+   "mode": "whole-class",
+   "prep": "print",
+   "minutes": 40,
+   "keywords": [
+    "toefl",
+    "itp",
+    "listening",
+    "practice test",
+    "conversation",
+    "talk",
+    "tts",
+    "answer sheet"
+   ],
+   "status": "live",
+   "section": "toefl"
+  },
+  {
    "id": "toefl-itp",
    "hub": "advanced",
    "path": "toefl-itp.html",
