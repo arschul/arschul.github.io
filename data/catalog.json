@@ -804,7 +804,7 @@
    "hub": "advanced",
    "path": "toefl/arena.html",
    "title": "TOEFL Arena",
-   "blurb": "Team play for TOEFL ITP on the projector, for grammar and listening: vote, discuss and vote again, two-stage tests, Trap Court, Written Expression relays, confidence bets, pacing sprints, Dictogloss on lecture talks and Part A Improv, with questions drawn live from Grammar Practice and ITP Listening.",
+   "blurb": "Team play for TOEFL ITP on the projector, for grammar, listening and reading: vote, discuss and vote again, two-stage tests, Trap Court, Written Expression relays, confidence bets, pacing sprints, Dictogloss, Part A Improv and Jigsaw Reading, with questions drawn live from Grammar Practice, ITP Listening and ITP Reading.",
    "icon": "",
    "levels": [
     "B1",
@@ -814,6 +814,7 @@
    "skills": [
     "grammar",
     "listening",
+    "reading",
     "speaking",
     "assessment"
    ],
@@ -835,7 +836,9 @@
     "written expression",
     "dictogloss",
     "improv",
-    "listening"
+    "listening",
+    "jigsaw",
+    "reading"
    ],
    "status": "live",
    "section": "toefl"
@@ -868,6 +871,40 @@
     "talk",
     "tts",
     "answer sheet"
+   ],
+   "status": "live",
+   "section": "toefl"
+  },
+  {
+   "id": "toefl-reading",
+   "hub": "advanced",
+   "path": "toefl/reading.html",
+   "title": "TOEFL ITP Reading",
+   "blurb": "A full TOEFL ITP Reading section: five academic passages with ten questions each. Run it as a timed paper test with a pacing clock on the projector, or work through it one question at a time with the evidence paragraph highlighted.",
+   "icon": "",
+   "levels": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "skills": [
+    "reading",
+    "vocabulary",
+    "assessment"
+   ],
+   "mode": "whole-class",
+   "prep": "print",
+   "minutes": 55,
+   "keywords": [
+    "toefl",
+    "itp",
+    "reading",
+    "practice test",
+    "passage",
+    "main idea",
+    "inference",
+    "vocabulary in context",
+    "booklet"
    ],
    "status": "live",
    "section": "toefl"
