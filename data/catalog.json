@@ -4473,7 +4473,7 @@
    "hub": "games",
    "path": "tictactoe/tictactoe.html",
    "title": "Ultimate Tic Tac Toe",
-   "blurb": "How many boards can you play at the same time?",
+   "blurb": "Three games in one box: Classic, Ultimate (nine boards in one) and Gobble Up with nesting cups. Play team vs team or against the computer.",
    "icon": "",
    "levels": [],
    "skills": [
@@ -4488,11 +4488,16 @@
     "strategy",
     "tac",
     "tic",
-    "toe"
+    "toe",
+    "ultimate",
+    "gobble",
+    "noughts",
+    "crosses",
+    "computer"
    ],
    "status": "live",
    "added": "2025-08-23",
-   "updated": "2026-09-02",
+   "updated": "2026-12-08",
    "cover": "covers/tictactoe.webp"
   },
   {
