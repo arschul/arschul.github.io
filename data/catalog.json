@@ -869,7 +869,7 @@
    "hub": "advanced",
    "path": "toefl/arena.html",
    "title": "TOEFL Arena",
-   "blurb": "Team play for TOEFL ITP on the projector, for grammar, listening and reading: vote, discuss and vote again, two-stage tests, Trap Court, Written Expression relays, confidence bets, pacing sprints, Be the Test Writer, Dictogloss, Part A Improv and Jigsaw Reading, with questions drawn live from Grammar Practice, ITP Listening and ITP Reading.",
+   "blurb": "Team play for TOEFL ITP on the projector, for grammar, listening, reading and writing: vote, discuss and vote again, two-stage tests, Trap Court, Written Expression relays, confidence bets, pacing sprints, Be the Test Writer, Dictogloss, Part A Improv, Jigsaw Reading, Outline Race and Peer Review Stations, with questions drawn live from Grammar Practice, ITP Listening, ITP Reading and Essay Coach.",
    "icon": "",
    "levels": [
     "B1",
@@ -880,6 +880,7 @@
     "grammar",
     "listening",
     "reading",
+    "writing",
     "speaking",
     "assessment"
    ],
