@@ -4532,7 +4532,7 @@
    "hub": "games",
    "path": "toptwenty/toptwenty.html",
    "title": "Top Twenty",
-   "blurb": "Rank it like a boss!",
+   "blurb": "Name the twenty answers on a ranked list, from the biggest movies to the largest countries. Teams take turns, and harder finds can be worth more.",
    "icon": "",
    "levels": [],
    "skills": [
@@ -4543,15 +4543,18 @@
    "minutes": 20,
    "keywords": [
     "guessing",
-    "it",
     "lists",
     "rank",
     "ranking",
-    "trivia"
+    "trivia",
+    "top 20",
+    "categories",
+    "quiz",
+    "hall of fame"
    ],
    "status": "live",
    "added": "2026-06-06",
-   "updated": "2026-09-02",
+   "updated": "2026-12-09",
    "cover": "covers/toptwenty.webp"
   },
   {
