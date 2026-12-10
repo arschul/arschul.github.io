@@ -3893,7 +3893,7 @@
    "hub": "games",
    "path": "mastermind/mastermind.html",
    "title": "Mastermind",
-   "blurb": "Crack the secret color code — guess the peg sequence with feedback clues.",
+   "blurb": "Teams make secret gem codes for each other, then crack them with gold and white clue pegs. Fewest guesses wins.",
    "icon": "",
    "levels": [],
    "skills": [
@@ -3907,11 +3907,14 @@
     "code",
     "colors",
     "deduction",
-    "pegs"
+    "pegs",
+    "gems",
+    "vault",
+    "logic"
    ],
    "status": "live",
    "added": "2026-06-24",
-   "updated": "2026-09-02",
+   "updated": "2026-12-10",
    "cover": "covers/mastermind.webp"
   },
   {
