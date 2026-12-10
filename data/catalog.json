@@ -4598,7 +4598,7 @@
    "hub": "games",
    "path": "truorfalse/truorfalse.html",
    "title": "True or False",
-   "blurb": "Fact or Fake?",
+   "blurb": "Read a fact, then bet your coins on true or false. Fewer teams on your side pays more, and a lone right answer is a scoop.",
    "icon": "",
    "levels": [
     "A1",
@@ -4606,22 +4606,30 @@
     "B1"
    ],
    "skills": [
-    "reading"
+    "reading",
+    "speaking"
    ],
    "mode": "team",
    "prep": "none",
-   "minutes": 15,
+   "minutes": 30,
    "keywords": [
     "fact",
     "facts",
     "fake",
     "false",
     "or",
-    "true"
+    "true",
+    "bet",
+    "betting",
+    "wager",
+    "coins",
+    "strategy",
+    "fact check",
+    "quiz"
    ],
    "status": "live",
    "added": "2026-04-20",
-   "updated": "2026-09-03",
+   "updated": "2026-12-10",
    "cover": "covers/truorfalse.webp"
   },
   {
