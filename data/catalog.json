@@ -3246,7 +3246,7 @@
    ],
    "status": "live",
    "added": "2025-07-07",
-   "updated": "2026-09-02",
+   "updated": "2026-12-10",
    "cover": "covers/emoji.webp"
   },
   {
@@ -3979,7 +3979,7 @@
    ],
    "status": "live",
    "added": "2026-04-12",
-   "updated": "2026-09-02",
+   "updated": "2026-12-10",
    "cover": "covers/mistake-hunters.webp"
   },
   {
@@ -4041,7 +4041,7 @@
    "hub": "games",
    "path": "peel/peel.html",
    "title": "Peel!",
-   "blurb": "Word-grid race in the style of Bananagrams. Build your own crossword, peel a tile when you use them all, and shout Bananas! when the Bunch runs out.",
+   "blurb": "Teams take turns on one shared word board. Make as many words as you can from your tiles, pass when you are stuck, or swap your whole hand. Use every tile for a Peel! bonus.",
    "icon": "",
    "levels": [
     "A2",
@@ -4062,13 +4062,13 @@
     "letters",
     "tiles",
     "word building",
-    "race",
+    "scrabble",
     "dump",
     "rotten"
    ],
    "status": "live",
    "added": "2026-11-14",
-   "updated": "2026-11-14",
+   "updated": "2026-12-11",
    "cover": "covers/peel.webp"
   },
   {
