@@ -11314,6 +11314,33 @@
    "klass": "Advanced",
    "mode": "teacher",
    "topic": "Cultivated Meat"
+  },
+  {
+   "id": "phase-10",
+   "hub": "games",
+   "path": "phase-10/phase-10.html",
+   "title": "Phase 10",
+   "blurb": "Phase 10 with a standard deck: name the teams, tick who made their phase each round, add hand points, and race up the ten steps.",
+   "icon": "",
+   "levels": [],
+   "skills": [
+    "speaking"
+   ],
+   "mode": "team",
+   "prep": "setup",
+   "minutes": 30,
+   "keywords": [
+    "card game",
+    "phase 10",
+    "sets",
+    "runs",
+    "tracker",
+    "family",
+    "rummy"
+   ],
+   "status": "live",
+   "added": "2026-12-19",
+   "cover": "covers/phase-10.webp"
   }
  ]
 }
