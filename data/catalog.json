@@ -2824,6 +2824,33 @@
    "cover": "covers/cant-stop.webp"
   },
   {
+   "id": "curio-cabinet",
+   "hub": "games",
+   "path": "curio-cabinet/curio-cabinet.html",
+   "title": "Curio Cabinet",
+   "blurb": "Roll the emoji die, open a drawer and find a match. Remember what's behind every drawer.",
+   "icon": "",
+   "levels": [],
+   "skills": [
+    "vocabulary"
+   ],
+   "mode": "team",
+   "prep": "none",
+   "minutes": 20,
+   "keywords": [
+    "memory",
+    "emoji",
+    "dice",
+    "drawers",
+    "concentration",
+    "vocabulary",
+    "matching"
+   ],
+   "status": "live",
+   "added": "2026-12-20",
+   "cover": "covers/curio-cabinet.webp"
+  },
+  {
    "id": "bee",
    "hub": "games",
    "path": "bee/bee.html",
