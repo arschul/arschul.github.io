@@ -11368,6 +11368,41 @@
    "status": "live",
    "added": "2026-12-19",
    "cover": "covers/phase-10.webp"
+  },
+  {
+   "id": "dungeon-deck",
+   "hub": "games",
+   "path": "dungeon-deck/dungeon-deck.html",
+   "title": "Dungeon Deck",
+   "blurb": "Four cards in every room: fight, drink or run, and get to the end of the deck alive. One shared hero, or 2–4 teams in rival dungeons.",
+   "icon": "",
+   "levels": [],
+   "skills": [
+    "speaking"
+   ],
+   "mode": "team",
+   "prep": "none",
+   "minutes": 20,
+   "keywords": [
+    "scoundrel",
+    "dungeon",
+    "cards",
+    "card game",
+    "monsters",
+    "weapons",
+    "potions",
+    "pixel art",
+    "8-bit",
+    "roguelike",
+    "solitaire",
+    "strategy",
+    "cooperative",
+    "reward",
+    "end of term"
+   ],
+   "status": "live",
+   "added": "2026-12-23",
+   "cover": "covers/dungeon-deck.webp"
   }
  ]
 }
